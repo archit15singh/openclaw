@@ -1,0 +1,3 @@
+Local IRC direct message · ngIRCd 29
+operator → clawbot  /update
+clawbot → operator  The Gateway launcher can no longer run Node.js. Restart the Gateway with a working Node.js installation, then retry the update.

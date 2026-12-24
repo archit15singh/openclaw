@@ -1,0 +1,11 @@
+{
+  "commit": "2c0a99e402cac52f73337ad0d2b74c0384ddc165",
+  "command": "update --tag 2026.12.21-beta.2 --timeout 275",
+  "tty": true,
+  "input_bytes": 0,
+  "exit": 1,
+  "recovery": true,
+  "trial": "absent",
+  "health": 200,
+  "ready": 200
+}

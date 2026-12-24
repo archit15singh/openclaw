@@ -1,0 +1,32 @@
+macOS arm64, Node v24.22.0, installed package at 2c0a99e402cac52f73337ad0d2b74c0384ddc165
+Isolated npm prefix. After startup, installed the older plugin without enabling it.
+$ openclaw plugins install npm:@openclaw/irc@2026.12.17 --force --no-enable
+$ openclaw plugins info irc --json
+@openclaw/irc 2026.12.17 (selected version field)
+Removed the Node symlink used to launch the foreground Gateway.
+$ openclaw update --tag 2026.12.18 --json
+stdout (selected fields and plugin step only)
+{
+  "status": "failed",
+  "phase": "finished",
+  "reason": "launcher-node-unavailable",
+  "origin": {
+    "cause": "refused",
+    "nextAction": "Plugin maintenance completed. Restart the Gateway with working Node.js."
+  },
+  "steps": [
+    {
+      "step": "plugins",
+      "status": "completed",
+      "startedAtMs": 1798105063892,
+      "endedAtMs": 1798105068315
+    }
+  ]
+}
+exit 1
+$ openclaw plugins info irc --json
+@openclaw/irc 2026.12.18 (selected version field)
+install.installedAt: 2026-12-24T09:37:47.451Z (1798105067451 ms)
+$ openclaw update status --json
+Same run in history: skipped / already-current. Identical steps.
+No pending trial. Same launcher alive. Health and readiness 200 before and after.
