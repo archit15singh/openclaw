@@ -1,0 +1,94 @@
+{
+  "stable": {
+    "history": {
+      "before": {
+        "version": "2026.12.19"
+      },
+      "after": {
+        "version": "2026.12.18",
+        "buildId": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z"
+      },
+      "target": {
+        "kind": "package",
+        "version": "2026.12.18"
+      },
+      "status": "succeeded",
+      "phase": "finished",
+      "reason": null
+    },
+    "serving": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z",
+    "trial": "committed",
+    "exit": 0,
+    "health_before_after": [
+      200,
+      200
+    ],
+    "readiness_before_after": [
+      200,
+      200
+    ]
+  },
+  "refuse": {
+    "history": {
+      "before": {
+        "version": "2026.12.18",
+        "sha": "f11b578b710a8c5d00d78c3337dd230bc0dfd5c4",
+        "buildId": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z"
+      },
+      "after": {
+        "version": "2026.12.18",
+        "sha": "f11b578b710a8c5d00d78c3337dd230bc0dfd5c4",
+        "buildId": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z"
+      },
+      "target": {
+        "kind": "package",
+        "version": "2026.12.21-beta.2"
+      },
+      "status": "failed",
+      "phase": "finished",
+      "reason": "launcher-node-unavailable"
+    },
+    "serving": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z",
+    "trial": null,
+    "exit": 1,
+    "health_before_after": [
+      200,
+      200
+    ],
+    "readiness_before_after": [
+      200,
+      200
+    ]
+  },
+  "retry": {
+    "history": {
+      "before": {
+        "version": "2026.12.18",
+        "sha": "f11b578b710a8c5d00d78c3337dd230bc0dfd5c4",
+        "buildId": "2026.12.18-f11b578b710a-2026-12-24T09-01-25.244Z"
+      },
+      "after": {
+        "version": "2026.12.21-beta.2",
+        "buildId": "2026.12.21-beta.2-release-72178411a50b-2026-12-23T10-09-51.000Z"
+      },
+      "target": {
+        "kind": "package",
+        "version": "2026.12.21-beta.2"
+      },
+      "status": "succeeded",
+      "phase": "finished",
+      "reason": null
+    },
+    "serving": "2026.12.21-beta.2-release-72178411a50b-2026-12-23T10-09-51.000Z",
+    "trial": "committed",
+    "exit": 0,
+    "health_before_after": [
+      200,
+      200
+    ],
+    "readiness_before_after": [
+      200,
+      200
+    ]
+  }
+}
