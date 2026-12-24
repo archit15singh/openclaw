@@ -1,0 +1,164 @@
+{
+  "base": "96b3ae3eeb4e316f7ae635b0f06dfef17f9fb46e",
+  "candidate": "b1b36f6107d169e63bc08c0b7a2c3002bfff6f41",
+  "contract_sha256": "67ae956354bae147bf0bcda97ce92d7d0c5e40dfa5de1394a257415ea12a7925",
+  "regression_paths": [
+    "src/gateway/server-methods/update-run.test.ts"
+  ],
+  "command": [
+    "bash",
+    "-o",
+    "pipefail",
+    "-c",
+    "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'launcher lost' 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+  ],
+  "before": {
+    "exit": 1,
+    "expected_exit": 1,
+    "signal": "restart-unavailable",
+    "signal_observed": true,
+    "log": "before.log",
+    "log_sha256": "78d6ab11fc5fec203f29e127a25831edecfbba45fc816198ce91e1002a5530a8",
+    "passed": true
+  },
+  "after": {
+    "exit": 0,
+    "expected_exit": 0,
+    "signal": "1 passed",
+    "signal_observed": true,
+    "log": "after.log",
+    "log_sha256": "32ed25e1fbbd00f5d44a68a43fe6e5b4b0539c293bed440b4a39e2f737a6543b",
+    "passed": true
+  },
+  "readiness": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "live_entrypoint": "Update RPC when the launcher Node path is missing",
+    "setup": {
+      "baseline": {
+        "exit": 0,
+        "expected_exit": 0,
+        "signal": "dependencies-ready",
+        "signal_observed": true,
+        "log": "baseline-setup.log",
+        "log_sha256": "886e55cd1460b1c16428ad4805a482e408ddb0bc58a7f784dbc4825bd92cf776",
+        "passed": true,
+        "name": "Install locked workspace dependencies",
+        "command": [
+          "bash",
+          "-c",
+          "pnpm install --frozen-lockfile --ignore-scripts --config.strict-dep-builds=false >install.log 2>&1 && echo dependencies-ready"
+        ]
+      },
+      "candidate": {
+        "exit": 0,
+        "expected_exit": 0,
+        "signal": "dependencies-ready",
+        "signal_observed": true,
+        "log": "candidate-setup.log",
+        "log_sha256": "886e55cd1460b1c16428ad4805a482e408ddb0bc58a7f784dbc4825bd92cf776",
+        "passed": true,
+        "name": "Install locked workspace dependencies",
+        "command": [
+          "bash",
+          "-c",
+          "pnpm install --frozen-lockfile --ignore-scripts --config.strict-dep-builds=false >install.log 2>&1 && echo dependencies-ready"
+        ]
+      }
+    },
+    "controls": {
+      "baseline": [
+        {
+          "exit": 0,
+          "expected_exit": 0,
+          "signal": "1 passed",
+          "signal_observed": true,
+          "log": "baseline-control-1.log",
+          "log_sha256": "229e7419b24f89f8fa80f4aba41e94245e83c024d90afa385be011e46ae58412",
+          "passed": true,
+          "name": "Prepared release restart",
+          "command": [
+            "bash",
+            "-o",
+            "pipefail",
+            "-c",
+            "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'restarts into the prepared release after the requested delay' 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+          ]
+        },
+        {
+          "exit": 0,
+          "expected_exit": 0,
+          "signal": "1 passed",
+          "signal_observed": true,
+          "log": "baseline-control-2.log",
+          "log_sha256": "c994027236c1b9d5b1d1816b8eca4259ef266760be926543936359954e56d410",
+          "passed": true,
+          "name": "Disabled respawn",
+          "command": [
+            "bash",
+            "-o",
+            "pipefail",
+            "-c",
+            "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'may not replace its process' 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+          ]
+        }
+      ],
+      "candidate": [
+        {
+          "exit": 0,
+          "expected_exit": 0,
+          "signal": "1 passed",
+          "signal_observed": true,
+          "log": "candidate-control-1.log",
+          "log_sha256": "87c4924c209f6d5055f0f9054002d4c62b2915bb31b361abc92dcef19f1fd2f1",
+          "passed": true,
+          "name": "Prepared release restart",
+          "command": [
+            "bash",
+            "-o",
+            "pipefail",
+            "-c",
+            "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'restarts into the prepared release after the requested delay' 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+          ]
+        },
+        {
+          "exit": 0,
+          "expected_exit": 0,
+          "signal": "1 passed",
+          "signal_observed": true,
+          "log": "candidate-control-2.log",
+          "log_sha256": "83622e6113f038afba2135cb252d5721bd078925e2eb059f5b364b59209ab1ea",
+          "passed": true,
+          "name": "Disabled respawn",
+          "command": [
+            "bash",
+            "-o",
+            "pipefail",
+            "-c",
+            "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'may not replace its process' 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+          ]
+        }
+      ]
+    },
+    "suite": {
+      "exit": 0,
+      "expected_exit": 0,
+      "signal": "passed 2 Vitest shards",
+      "signal_observed": true,
+      "log": "suite.log",
+      "log_sha256": "e3a3c4400b7c6a19270723eb023faa17dda6930f15f88832ff2ebc9ec5d14e0d",
+      "passed": true,
+      "name": "Update RPC and process respawn suites",
+      "command": [
+        "bash",
+        "-o",
+        "pipefail",
+        "-c",
+        "OPENCLAW_VITEST_RUNTIME=node pnpm test src/gateway/server-methods/update-run.test.ts --maxWorkers=1 src/infra/process-respawn.test.ts 2>&1 | grep -E 'AssertionError: expected|restart-unavailable|Tests  |passed [12] Vitest|launcher lost its Node|restart.*after the requested delay|may not replace its process'"
+      ]
+    },
+    "exclusions": {
+      "failure": "The regression exercises refusal. Full installed upgrade and failures after admission are outside this replay."
+    }
+  },
+  "verdict": "verified"
+}

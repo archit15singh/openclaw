@@ -1,0 +1,7 @@
+ × |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses an update before stopping a Gateway whose launcher lost its Node executable 1459ms
+ ↓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses before preparing a release when the Gateway may not replace its process
+ ↓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > restarts into the prepared release after the requested delay
+ FAIL  |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses an update before stopping a Gateway whose launcher lost its Node executable
+AssertionError: expected { …(7) } to match object { runId: null, ok: false, …(2) }
+-   "code": "restart-unavailable",
+      Tests  1 failed | 48 skipped (49)

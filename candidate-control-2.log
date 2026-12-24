@@ -1,0 +1,6 @@
+$ node scripts/test-projects.mts src/gateway/server-methods/update-run.test.ts --maxWorkers=1 -t 'may not replace its process'
+ ↓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses an update before stopping a Gateway whose launcher lost its Node executable
+ ✓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses before preparing a release when the Gateway may not replace its process 1156ms
+ ↓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > restarts into the prepared release after the requested delay
+      Tests  1 passed | 48 skipped (49)
+[test] passed 1 Vitest shard in 22.05s

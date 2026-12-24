@@ -1,0 +1,6 @@
+ ✓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses an update before stopping a Gateway whose launcher lost its Node executable 3ms
+ ✓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > refuses before preparing a release when the Gateway may not replace its process 3ms
+ ✓ |gateway-methods| src/gateway/server-methods/update-run.test.ts > restarts into the prepared release after the requested delay 380ms
+      Tests  49 passed (49)
+      Tests  32 passed (32)
+[test] passed 2 Vitest shards in 57.33s
