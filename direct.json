@@ -1,0 +1,119 @@
+{
+  "route": "retry",
+  "baseline": "published openclaw@2026.12.19, SQLite user_version 42",
+  "seed": "Copy of a completed already-current update, with a synthetic interrupted activation and stale after_json added",
+  "candidate": {
+    "version": "2026.12.18",
+    "sha": "b50e8d2896f067cd085678c3caf09c8f66be6ce0",
+    "buildId": "2026.12.18-b50e8d2896f0-2026-12-24T09-58-53.112Z"
+  },
+  "views": {
+    "before": {
+      "activeRun": {
+        "status": "running",
+        "reason": null,
+        "phase": "activating",
+        "after": {
+          "version": "2026.12.21-beta.2",
+          "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "buildId": "staged-fixture"
+        },
+        "target": {
+          "kind": "package",
+          "version": "2026.12.21-beta.2"
+        }
+      },
+      "lastRun": {
+        "status": "running",
+        "reason": null,
+        "phase": "activating",
+        "after": {
+          "version": "2026.12.21-beta.2",
+          "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "buildId": "staged-fixture"
+        },
+        "target": {
+          "kind": "package",
+          "version": "2026.12.21-beta.2"
+        }
+      },
+      "interrupted_row_sqlite": {
+        "status": "running",
+        "reason": null,
+        "phase": "activating",
+        "after": {
+          "version": "2026.12.21-beta.2",
+          "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "buildId": "staged-fixture"
+        },
+        "target": {
+          "kind": "package",
+          "version": "2026.12.21-beta.2"
+        }
+      }
+    },
+    "after-retry": {
+      "lastRun": {
+        "status": "skipped",
+        "reason": "already-current",
+        "phase": "finished",
+        "after": {},
+        "target": {
+          "kind": "package",
+          "version": "2026.12.18"
+        }
+      },
+      "interrupted_row_sqlite": {
+        "status": "failed",
+        "reason": "interrupted",
+        "phase": "finished",
+        "after": {
+          "version": "2026.12.18",
+          "sha": "b50e8d2",
+          "buildId": null
+        },
+        "target": {
+          "kind": "package",
+          "version": "2026.12.21-beta.2"
+        }
+      }
+    },
+    "subsequent-start": {
+      "lastRun": {
+        "status": "skipped",
+        "reason": "already-current",
+        "phase": "finished",
+        "after": {},
+        "target": {
+          "kind": "package",
+          "version": "2026.12.18"
+        }
+      },
+      "interrupted_row_sqlite": {
+        "status": "failed",
+        "reason": "interrupted",
+        "phase": "finished",
+        "after": {
+          "version": "2026.12.18",
+          "sha": "b50e8d2",
+          "buildId": null
+        },
+        "target": {
+          "kind": "package",
+          "version": "2026.12.21-beta.2"
+        }
+      }
+    }
+  },
+  "checks": [
+    "Original completed row unchanged",
+    "Target unchanged",
+    "Dead lock retired",
+    "Interrupted row byte-for-byte unchanged on subsequent start"
+  ],
+  "commands": [
+    "openclaw update status --json (selected fields at each observation)",
+    "openclaw gateway run --bind loopback --allow-unconfigured",
+    "openclaw update --tag 2026.12.18 --yes --no-restart --json"
+  ]
+}
