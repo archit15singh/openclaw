@@ -1,0 +1,48 @@
+{
+  "commit": "ab0419564edaf173ff5beb38b70162e22d632a8e",
+  "package_sha256": "b290bd25806cfb8e47fd7ecfa5f12385b1c5bc9e0c5537ed1970b884ba2044c4",
+  "platform": "macOS arm64, Node 24.22.0, isolated npm prefix and foreground release launcher, no native service",
+  "seed": "Fresh private home. Same state and history throughout the three CLI runs. No migration fixture.",
+  "final_sqlite_user_version": 42,
+  "cli": [
+    {
+      "step": "stable",
+      "serving_before": "2026.12.19-release-52db31dfe20c-2026-12-23T12-32-14.000Z",
+      "serving_after": "2026.12.18-ab0419564eda-2026-12-24T06-42-34.225Z",
+      "target": "2026.12.18",
+      "status": "succeeded",
+      "phase": "finished",
+      "reason": null,
+      "trial": "committed",
+      "exit": 0,
+      "healthz": 200,
+      "readyz": 200
+    },
+    {
+      "step": "refuse",
+      "serving_before": "2026.12.18-ab0419564eda-2026-12-24T06-42-34.225Z",
+      "serving_after": "2026.12.18-ab0419564eda-2026-12-24T06-42-34.225Z",
+      "target": "2026.12.21-beta.2",
+      "status": "failed",
+      "phase": "finished",
+      "reason": "launcher-node-unavailable",
+      "trial": "absent",
+      "exit": 1,
+      "healthz": 200,
+      "readyz": 200
+    },
+    {
+      "step": "retry",
+      "serving_before": "2026.12.18-ab0419564eda-2026-12-24T06-42-34.225Z",
+      "serving_after": "2026.12.21-beta.2-release-72178411a50b-2026-12-23T10-09-51.000Z",
+      "target": "2026.12.21-beta.2",
+      "status": "succeeded",
+      "phase": "finished",
+      "reason": null,
+      "trial": "committed",
+      "exit": 0,
+      "healthz": 200,
+      "readyz": 200
+    }
+  ]
+}
