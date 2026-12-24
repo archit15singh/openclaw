@@ -1,0 +1,528 @@
+{
+  "status": "passed",
+  "baseline": {
+    "spec": "openclaw@2026.12.19",
+    "version": "2026.12.19"
+  },
+  "candidate": {
+    "kind": "tarball",
+    "version": "2026.12.18"
+  },
+  "baselineCompanion": null,
+  "missingLoadPath": {
+    "applicability": "supported",
+    "reason": null
+  },
+  "scenario": "base",
+  "installedVersion": "2026.12.18",
+  "candidateInstallMode": "updater",
+  "updateRestartMode": "manual",
+  "updateOutcome": "success",
+  "updateRecovery": null,
+  "updateRestartSource": null,
+  "firstHopPostCore": {
+    "availability": "unavailable",
+    "reason": "No complete exit snapshot; original outcome unknown"
+  },
+  "timings": {
+    "startupSeconds": 9,
+    "updateRestartSeconds": null,
+    "idempotenceSeconds": null,
+    "idempotenceBudgetSeconds": null,
+    "healthzSeconds": 1,
+    "readyzSeconds": 1,
+    "statusSeconds": 1
+  },
+  "phases": [
+    {
+      "phase": "storage-preflight",
+      "status": "started",
+      "at": "2026-12-24T10:33:59.361Z"
+    },
+    {
+      "phase": "storage-preflight",
+      "status": "passed",
+      "at": "2026-12-24T10:33:59.373Z"
+    },
+    {
+      "phase": "validate-update-restart-mode",
+      "status": "started",
+      "at": "2026-12-24T10:33:59.382Z"
+    },
+    {
+      "phase": "validate-update-restart-mode",
+      "status": "passed",
+      "at": "2026-12-24T10:33:59.393Z"
+    },
+    {
+      "phase": "validate-worker-cell",
+      "status": "started",
+      "at": "2026-12-24T10:33:59.403Z"
+    },
+    {
+      "phase": "validate-worker-cell",
+      "status": "passed",
+      "at": "2026-12-24T10:33:59.412Z"
+    },
+    {
+      "phase": "reset-run-state",
+      "status": "started",
+      "at": "2026-12-24T10:33:59.423Z"
+    },
+    {
+      "phase": "reset-run-state",
+      "status": "passed",
+      "at": "2026-12-24T10:33:59.433Z"
+    },
+    {
+      "phase": "install-baseline",
+      "status": "started",
+      "at": "2026-12-24T10:33:59.442Z"
+    },
+    {
+      "phase": "install-baseline",
+      "status": "passed",
+      "at": "2026-12-24T10:34:25.929Z"
+    },
+    {
+      "phase": "initialize-state",
+      "status": "started",
+      "at": "2026-12-24T10:34:25.942Z"
+    },
+    {
+      "phase": "initialize-state",
+      "status": "passed",
+      "at": "2026-12-24T10:34:25.960Z"
+    },
+    {
+      "phase": "apply-baseline-config-recipe",
+      "status": "started",
+      "at": "2026-12-24T10:34:25.972Z"
+    },
+    {
+      "phase": "apply-baseline-config-recipe",
+      "status": "passed",
+      "at": "2026-12-24T10:34:47.233Z"
+    },
+    {
+      "phase": "missing-load-path-seed",
+      "status": "started",
+      "at": "2026-12-24T10:34:47.259Z"
+    },
+    {
+      "phase": "missing-load-path-seed",
+      "status": "passed",
+      "at": "2026-12-24T10:34:47.311Z"
+    },
+    {
+      "phase": "validate-baseline-config",
+      "status": "started",
+      "at": "2026-12-24T10:34:47.326Z"
+    },
+    {
+      "phase": "validate-baseline-config",
+      "status": "passed",
+      "at": "2026-12-24T10:34:48.234Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-start",
+      "status": "started",
+      "at": "2026-12-24T10:34:48.256Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-start",
+      "status": "passed",
+      "at": "2026-12-24T10:34:54.324Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-ready",
+      "status": "started",
+      "at": "2026-12-24T10:34:54.353Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-ready",
+      "status": "passed",
+      "at": "2026-12-24T10:34:54.571Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-stop",
+      "status": "started",
+      "at": "2026-12-24T10:34:54.586Z"
+    },
+    {
+      "phase": "missing-load-path-baseline-stop",
+      "status": "passed",
+      "at": "2026-12-24T10:34:55.863Z"
+    },
+    {
+      "phase": "resolve-candidate",
+      "status": "started",
+      "at": "2026-12-24T10:34:55.875Z"
+    },
+    {
+      "phase": "resolve-candidate",
+      "status": "passed",
+      "at": "2026-12-24T10:34:56.927Z"
+    },
+    {
+      "phase": "resolve-candidate-install-mode",
+      "status": "started",
+      "at": "2026-12-24T10:34:56.942Z"
+    },
+    {
+      "phase": "resolve-candidate-install-mode",
+      "status": "passed",
+      "at": "2026-12-24T10:34:56.957Z"
+    },
+    {
+      "phase": "candidate-package-identity",
+      "status": "started",
+      "at": "2026-12-24T10:34:56.968Z"
+    },
+    {
+      "phase": "candidate-package-identity",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.537Z"
+    },
+    {
+      "phase": "configure-clawhub-fixture",
+      "status": "started",
+      "at": "2026-12-24T10:34:58.546Z"
+    },
+    {
+      "phase": "configure-clawhub-fixture",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.868Z"
+    },
+    {
+      "phase": "prepare-update-restart-probe",
+      "status": "started",
+      "at": "2026-12-24T10:34:58.881Z"
+    },
+    {
+      "phase": "prepare-update-restart-probe",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.892Z"
+    },
+    {
+      "phase": "bootstrap-mobile-pairing",
+      "status": "started",
+      "at": "2026-12-24T10:34:58.903Z"
+    },
+    {
+      "phase": "bootstrap-mobile-pairing",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.915Z"
+    },
+    {
+      "phase": "seed-state",
+      "status": "started",
+      "at": "2026-12-24T10:34:58.926Z"
+    },
+    {
+      "phase": "seed-state",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.975Z"
+    },
+    {
+      "phase": "install-baseline-plugin-dependencies",
+      "status": "started",
+      "at": "2026-12-24T10:34:58.985Z"
+    },
+    {
+      "phase": "install-baseline-plugin-dependencies",
+      "status": "passed",
+      "at": "2026-12-24T10:34:58.996Z"
+    },
+    {
+      "phase": "seed-legacy-plugin-dependency-debris",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.006Z"
+    },
+    {
+      "phase": "seed-legacy-plugin-dependency-debris",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.016Z"
+    },
+    {
+      "phase": "assert-legacy-plugin-dependency-debris",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.027Z"
+    },
+    {
+      "phase": "assert-legacy-plugin-dependency-debris",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.037Z"
+    },
+    {
+      "phase": "seed-source-only-plugin-shadow",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.049Z"
+    },
+    {
+      "phase": "seed-source-only-plugin-shadow",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.059Z"
+    },
+    {
+      "phase": "assert-baseline",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.069Z"
+    },
+    {
+      "phase": "assert-baseline",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.186Z"
+    },
+    {
+      "phase": "seed-legacy-runtime-deps-symlink",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.197Z"
+    },
+    {
+      "phase": "seed-legacy-runtime-deps-symlink",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.208Z"
+    },
+    {
+      "phase": "configure-plugin-registry",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.218Z"
+    },
+    {
+      "phase": "configure-plugin-registry",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.576Z"
+    },
+    {
+      "phase": "missing-load-path-unavailable",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.587Z"
+    },
+    {
+      "phase": "missing-load-path-unavailable",
+      "status": "passed",
+      "at": "2026-12-24T10:34:59.632Z"
+    },
+    {
+      "phase": "update-candidate",
+      "status": "started",
+      "at": "2026-12-24T10:34:59.643Z"
+    },
+    {
+      "phase": "update-candidate",
+      "status": "passed",
+      "at": "2026-12-24T10:36:56.382Z"
+    },
+    {
+      "phase": "installed-package-identity",
+      "status": "started",
+      "at": "2026-12-24T10:36:56.394Z"
+    },
+    {
+      "phase": "installed-package-identity",
+      "status": "passed",
+      "at": "2026-12-24T10:36:57.279Z"
+    },
+    {
+      "phase": "missing-load-path-post-update",
+      "status": "started",
+      "at": "2026-12-24T10:36:57.290Z"
+    },
+    {
+      "phase": "missing-load-path-post-update",
+      "status": "passed",
+      "at": "2026-12-24T10:36:57.337Z"
+    },
+    {
+      "phase": "assert-automatic-migration",
+      "status": "started",
+      "at": "2026-12-24T10:36:57.348Z"
+    },
+    {
+      "phase": "assert-automatic-migration",
+      "status": "passed",
+      "at": "2026-12-24T10:36:57.490Z"
+    },
+    {
+      "phase": "mobile-pairing-candidate-first",
+      "status": "started",
+      "at": "2026-12-24T10:36:57.504Z"
+    },
+    {
+      "phase": "mobile-pairing-candidate-first",
+      "status": "passed",
+      "at": "2026-12-24T10:36:57.522Z"
+    },
+    {
+      "phase": "mobile-pairing-candidate-restart",
+      "status": "started",
+      "at": "2026-12-24T10:36:57.539Z"
+    },
+    {
+      "phase": "mobile-pairing-candidate-restart",
+      "status": "passed",
+      "at": "2026-12-24T10:36:57.557Z"
+    },
+    {
+      "phase": "assert-prepublish-requests",
+      "status": "started",
+      "at": "2026-12-24T10:36:57.569Z"
+    },
+    {
+      "phase": "assert-prepublish-requests",
+      "status": "passed",
+      "at": "2026-12-24T10:36:59.143Z"
+    },
+    {
+      "phase": "root-managed-vps-cli-usable",
+      "status": "started",
+      "at": "2026-12-24T10:36:59.154Z"
+    },
+    {
+      "phase": "root-managed-vps-cli-usable",
+      "status": "passed",
+      "at": "2026-12-24T10:36:59.164Z"
+    },
+    {
+      "phase": "assert-package-local-dependency-cleanup",
+      "status": "started",
+      "at": "2026-12-24T10:36:59.175Z"
+    },
+    {
+      "phase": "assert-package-local-dependency-cleanup",
+      "status": "passed",
+      "at": "2026-12-24T10:36:59.185Z"
+    },
+    {
+      "phase": "doctor",
+      "status": "started",
+      "at": "2026-12-24T10:36:59.195Z"
+    },
+    {
+      "phase": "doctor",
+      "status": "passed",
+      "at": "2026-12-24T10:37:25.553Z"
+    },
+    {
+      "phase": "assert-legacy-plugin-dependency-debris-cleaned",
+      "status": "started",
+      "at": "2026-12-24T10:37:25.565Z"
+    },
+    {
+      "phase": "assert-legacy-plugin-dependency-debris-cleaned",
+      "status": "passed",
+      "at": "2026-12-24T10:37:25.576Z"
+    },
+    {
+      "phase": "assert-legacy-runtime-deps-symlink-repaired",
+      "status": "started",
+      "at": "2026-12-24T10:37:25.587Z"
+    },
+    {
+      "phase": "assert-legacy-runtime-deps-symlink-repaired",
+      "status": "passed",
+      "at": "2026-12-24T10:37:25.599Z"
+    },
+    {
+      "phase": "validate-post-doctor-config",
+      "status": "started",
+      "at": "2026-12-24T10:37:25.611Z"
+    },
+    {
+      "phase": "validate-post-doctor-config",
+      "status": "passed",
+      "at": "2026-12-24T10:37:26.400Z"
+    },
+    {
+      "phase": "missing-load-path-doctor-lint",
+      "status": "started",
+      "at": "2026-12-24T10:37:26.411Z"
+    },
+    {
+      "phase": "missing-load-path-doctor-lint",
+      "status": "passed",
+      "at": "2026-12-24T10:37:28.254Z"
+    },
+    {
+      "phase": "missing-load-path-post-doctor",
+      "status": "started",
+      "at": "2026-12-24T10:37:28.265Z"
+    },
+    {
+      "phase": "missing-load-path-post-doctor",
+      "status": "passed",
+      "at": "2026-12-24T10:37:28.312Z"
+    },
+    {
+      "phase": "assert-survival",
+      "status": "started",
+      "at": "2026-12-24T10:37:28.321Z"
+    },
+    {
+      "phase": "assert-survival",
+      "status": "passed",
+      "at": "2026-12-24T10:37:28.457Z"
+    },
+    {
+      "phase": "fixture-plugin-consent",
+      "status": "started",
+      "at": "2026-12-24T10:37:28.467Z"
+    },
+    {
+      "phase": "assert-prepublish-recovery-requests",
+      "status": "started",
+      "at": "2026-12-24T10:37:28.476Z"
+    },
+    {
+      "phase": "assert-prepublish-recovery-requests",
+      "status": "passed",
+      "at": "2026-12-24T10:37:29.546Z"
+    },
+    {
+      "phase": "fixture-plugin-consent",
+      "status": "passed",
+      "at": "2026-12-24T10:37:29.555Z"
+    },
+    {
+      "phase": "gateway-start",
+      "status": "started",
+      "at": "2026-12-24T10:37:29.565Z"
+    },
+    {
+      "phase": "gateway-start",
+      "status": "passed",
+      "at": "2026-12-24T10:37:38.410Z"
+    },
+    {
+      "phase": "gateway-probes",
+      "status": "started",
+      "at": "2026-12-24T10:37:38.420Z"
+    },
+    {
+      "phase": "gateway-probes",
+      "status": "passed",
+      "at": "2026-12-24T10:37:38.565Z"
+    },
+    {
+      "phase": "gateway-status",
+      "status": "started",
+      "at": "2026-12-24T10:37:38.574Z"
+    },
+    {
+      "phase": "gateway-status",
+      "status": "passed",
+      "at": "2026-12-24T10:37:39.196Z"
+    },
+    {
+      "phase": "missing-load-path-ready",
+      "status": "started",
+      "at": "2026-12-24T10:37:39.205Z"
+    },
+    {
+      "phase": "missing-load-path-ready",
+      "status": "passed",
+      "at": "2026-12-24T10:37:39.248Z"
+    }
+  ]
+}

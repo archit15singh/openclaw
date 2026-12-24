@@ -1,0 +1,43 @@
+macOS arm64, published openclaw@2026.12.19 upgraded to bf33f6f613355d4586b1f43eb0f10f6bed034eab
+Isolated foreground Gateway launched via a temporary Node.js symlink. Removed the symlink after readiness. Ran the installed CLI with working Node.js.
+Set the user immutable flag on the pending trial file before cleanup.
+
+$ openclaw update --tag 2026.12.21-beta.2 --yes --timeout 275
+The Gateway is still running, but its launcher can no longer run Node.js. An update may still be pending. Starting the Gateway may activate the prepared release. Check `openclaw update status` before restarting the Gateway with a working Node.js installation. EPERM: operation not permitted, unlink '$HOME/.openclaw/git-install/releases/.trial' | EPERM
+Exit 1 (terminal error excerpt, paths redacted)
+Gateway /healthz and /readyz both returned 200 before and after.
+
+$ openclaw update status --json
+{
+  "releaseStatus": {
+    "gateway": {
+      "kind": "responding",
+      "version": "2026.12.18",
+      "buildId": "2026.12.18-bf33f6f61335-2026-12-24T10-28-15.066Z"
+    },
+    "trial": {
+      "phase": "pending",
+      "version": "2026.12.21-beta.2"
+    }
+  },
+  "activeRun": {
+    "status": "running",
+    "phase": "activating",
+    "reason": null,
+    "target": {
+      "kind": "package",
+      "version": "2026.12.21-beta.2"
+    }
+  },
+  "lastRun": {
+    "status": "running",
+    "phase": "activating",
+    "reason": null,
+    "target": {
+      "kind": "package",
+      "version": "2026.12.21-beta.2"
+    }
+  }
+}
+Exit 0 (selected fields)
+Verified the trial file remained pending and SQLite still recorded running / activating for this update.
